@@ -1,0 +1,35 @@
+Checks on the authors' printed tables (Tables A C.11 to A C.15). They test the last step of the chain only.
+
+AI: 14 countries, 76 coefficients read; stars recomputed equal the printed ones in 76 of 76 (76 when rounding is allowed for)
+  text: 7.7 percent (FRA) to 31 percent (BEL), 10 countries; from the table: 7.68 (FRA) to 30.98 (BEL), 10 countries; same countries
+  as exact changes, 100*(exp(b)-1): 8.0 to 36.3 percent
+Big data: 11 countries, 62 coefficients read; stars recomputed equal the printed ones in 62 of 62 (62 when rounding is allowed for)
+  text: 5 percent (FRA) to 28 percent (KOR); from the table: 4.99 (FRA) to 27.70 (KOR), 10 countries; same countries
+  as exact changes, 100*(exp(b)-1): 5.1 to 31.9 percent
+IoT: 11 countries, 64 coefficients read; stars recomputed equal the printed ones in 64 of 64 (64 when rounding is allowed for)
+  text: 9 percent (NLD) to 23 percent (KOR), 9 countries; from the table: 9.24 (NLD) to 22.50 (KOR), 9 countries; same countries
+  as exact changes, 100*(exp(b)-1): 9.7 to 25.2 percent
+Robotics: 11 countries, 62 coefficients read; stars recomputed equal the printed ones in 62 of 62 (62 when rounding is allowed for)
+  text: 14 percent (DNK) to 21 percent (ITA); from the table: 12.89 (FRA) to 21.03 (ITA), 9 countries; DIFFERS
+  as exact changes, 100*(exp(b)-1): 13.8 to 23.4 percent
+3D printing: 11 countries, 64 coefficients read; stars recomputed equal the printed ones in 64 of 64 (64 when rounding is allowed for)
+  text: 8 percent (ITA) to 20 percent (JPN), 2 countries; from the table: 8.49 (ITA) to 20.25 (JPN), 2 countries; same countries
+  as exact changes, 100*(exp(b)-1): 8.9 to 22.4 percent
+
+Grid of Figure 4.12 from the printed tables:
+tech       ai bigdata   iot robotics printing3d
+country                                        
+BEL      +***    +***  +***      +**          0
+CAN      +***           +**                   0
+CHE         0    +***     0        0          0
+DEU       +**    +***                          
+DNK      +***     +**  +***     +***          0
+EST      +***                                  
+FRA       +**    +***  +***     +***          0
+GBR         0                    +**           
+ISR         0       0     0        0          0
+ITA      +***    +***  +***     +***        +**
+JPN         0    +***  +***      +**       +***
+KOR      +***    +***  +***     +***          0
+NLD      +***    +***  +***     +***          0
+PRT      +***    +***  +***     +***          0

@@ -1,0 +1,17 @@
+Tests on made-up files. No number from them is reported.
+
+passed  the three scripts run to the end for the 14 countries
+passed  coefficients, robust errors, N and R2 equal a second calculation in R, for the 14 countries
+passed  results and table keep the mark of a made-up input
+passed  age rows only for the countries that have them in the paper's table
+passed  Israel: 2-digit sectors for a technology other than AI, equal to the second calculation in R
+passed  size and age classes change at the limits of Annex A
+passed  switches: small firms kept, firms with no age dropped
+passed  a deflator by year only leaves every printed row unchanged
+passed  a deflator by sector and year does change it
+passed  a country unweighted in the paper ignores a weight column
+passed  weights from a register add up to the register's count in each cell
+passed  wrong inputs stop with a message (no weight and no register; a firm twice in one year; an answer that is not 0 or 1; a sector that does not exist; no turnover column)
+passed  a year with no deflator stops with a message
+passed  the planted effect lies in the 95 percent interval about as often as it should, over 300 made-up surveys
+passed  deliberate errors planted in copies of the code are caught (11: weights ignored; size limit off by one; age limit off by one; firms with no age dropped; small firms kept; logarithm to base 10; year dummies left out; Israel with the finer sectors; errors not robust; small-sample factor left out; R2 without the weights)

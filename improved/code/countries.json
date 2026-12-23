@@ -1,0 +1,17 @@
+{
+  "_source": "Paper: OECD STI Working Paper 2026/01. AI years: Table A B.2 (PDF pages 69-70). Weights and sector detail: note of Table A C.11 (PDF page 78). sector_fe is for AI; sector_fe_other, where given, is for the other four technologies, whose table notes (PDF pages 79-81) name 2-digit sectors with no exception for Israel. Age: a country has age rows in Table A C.11 or not (PDF pages 77-78). Survey notes: Annex A (PDF pages 62-63).",
+  "BEL": {"name": "Belgium",        "ai_years": [2020, 2022],       "weighted": true,  "sector_fe": "nace2", "age": true},
+  "CAN": {"name": "Canada",         "ai_years": [2023],             "weighted": false, "sector_fe": "nace2", "age": true},
+  "CHE": {"name": "Switzerland",    "ai_years": [2018, 2019, 2020], "weighted": true,  "sector_fe": "nace2", "age": true},
+  "DEU": {"name": "Germany",        "ai_years": [2018, 2020],       "weighted": false, "sector_fe": "nace2", "age": false},
+  "DNK": {"name": "Denmark",        "ai_years": [2016, 2017, 2018, 2020], "weighted": true, "sector_fe": "nace2", "age": true},
+  "EST": {"name": "Estonia",        "ai_years": [2022, 2023],       "weighted": true,  "sector_fe": "nace2", "age": false},
+  "FRA": {"name": "France",         "ai_years": [2020, 2022],       "weighted": true,  "sector_fe": "nace2", "age": true},
+  "GBR": {"name": "United Kingdom", "ai_years": [2023],             "weighted": true,  "sector_fe": "nace2", "age": false},
+  "ISR": {"name": "Israel",         "ai_years": [2020],             "weighted": true,  "sector_fe": "a38",   "sector_fe_other": "nace2", "age": true},
+  "ITA": {"name": "Italy",          "ai_years": [2020, 2022],       "weighted": true,  "sector_fe": "nace2", "age": false},
+  "JPN": {"name": "Japan",          "ai_years": [2019, 2021],       "weighted": true,  "sector_fe": "nace2", "age": true},
+  "KOR": {"name": "Korea",          "ai_years": [2017, 2018, 2019], "weighted": false, "sector_fe": "nace2", "age": true},
+  "NLD": {"name": "Netherlands",    "ai_years": [2019, 2020, 2021], "weighted": true,  "sector_fe": "nace2", "age": true},
+  "PRT": {"name": "Portugal",       "ai_years": [2020, 2022],       "weighted": true,  "sector_fe": "nace2", "age": true}
+}

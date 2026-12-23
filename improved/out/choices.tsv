@@ -1,0 +1,15 @@
+choice	options	chosen	why	place in the paper
+missing age	own class; firm dropped	own class (switch --age-missing)	Annex A names "a category for firms with missing information on age"; the table does not print that row	page 63
+firms with fewer than 10 persons	left out; kept	left out (switch --small)	"generally excluded from the analysis"; kept only for robustness checks	page 63
+deflator and purchasing power	any series	none supplied; read from a file when given	the paper names no series. One deflator per country and year cannot move the printed rows: year dummies (or the constant) take it up. A deflator by sector and year can	page 63
+weights from a business register	cells of year, sector and size; other cells	register count over sampled firms, by year, A38 sector and size class	the paper says only that they are computed when missing and a register exists	pages 19, 63
+sample used for register weights	before or after firms with no turnover are left out	before	the weight belongs to the survey design, not to this regression	not stated
+zero or missing turnover	left out; replaced	left out	the logarithm does not exist; no replacement is mentioned	page 39
+outliers in the baseline	none; trimmed	none	trimming the top 5 percent is named only as a robustness check (switch --trim-top5; by year and A38 sector, our reading)	page 64
+robust errors	small-sample factor n/(n-k); none; clustered by firm	factor n/(n-k), not clustered	default of Stata's regress with robust; the program is in Stata and the note says "robust standard errors"	page 78
+sector dummies with one firm	kept; dropped	kept	regress keeps them; the command reghdfe would drop them and lower N	not stated
+Switzerland and Germany, firms with 5 to 9 persons	left out; kept	left out	general rule; the table has no row below 10 to 19	pages 62-63
+range in the text	100*b; 100*(exp(b)-1)	100*b, the exact change beside it	France 0.0768 gives 7.7 and Belgium 0.3098 gives 31.0, as in the text	pages 40, 77
+countries in the range	all; only positive and significant	positive with p below 0.1	Switzerland (0.0383) is lower than France and is not the low end of the text	pages 40, 77
+other tables	extended regressions (Tables A C.16 to A C.20); adoption regressions	not written	not on the chain of the main output	pages 72-84
+founded after the survey year	age missing; age zero; left out	age missing	a negative age is an error in the record; the paper does not mention the case	not stated
