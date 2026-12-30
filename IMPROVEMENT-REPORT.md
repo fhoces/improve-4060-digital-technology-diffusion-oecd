@@ -5,8 +5,8 @@
 | Study | Digital Technology Diffusion in the Age of AI: Cross-Country Evidence from Microdata |
 | Authors | Flavio Calvino, Hélder Costa and Daniel Haerle, 2026 |
 | Version used | OECD Science, Technology and Industry Working Papers 2026/01, https://doi.org/10.1787/ebc2debe-en |
-| Census score before | 3 of 7: code and data not published; national experts ran the authors' Stata program on confidential firm surveys |
-| Census score after | 4 of 7: code now exists, and it cannot run without the confidential surveys; mark "our code" |
+| Census score before | 2 of 6: code and data not published; national experts ran the authors' Stata program on confidential firm surveys |
+| Census score after | 3 of 6: code now exists, and it cannot run without the confidential surveys; mark "our code" |
 | Date | 23 December 2026 |
 | Done by | Claude Opus 5.6, under the census project's improvement protocol |
 | Cost | 4.94 dollars at API list prices: 3.23 for the searches, the code and its checks and 1.71 for the second check and this repository |
